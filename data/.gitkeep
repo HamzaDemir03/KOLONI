@@ -1,0 +1,3 @@
+# Bu dosya data/ klasörünün Git'te takip edilmesini sağlar
+# Veri dosyaları .gitignore'da olduğu için bu klasör boş görünebilir
+
